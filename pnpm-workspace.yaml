@@ -4,7 +4,7 @@
 
 overrides:
   "@vitest/mocker": 5.1.0
-  ws: 8.23.0
+  postcss-selector-parser: 7.1.8
 engineStrict: true
 saveExact: true
 ignoreScripts: true
